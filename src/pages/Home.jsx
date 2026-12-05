@@ -20,7 +20,12 @@ export default function Home() {
       <section className="hero">
         <div className="container hero__grid">
           <Reveal>
-            <span className="hero__badge"><span className="dot" /> Admissions open · 2027–28</span>
+            <Link to="/admissions" className="hero__badge" aria-label="Admissions open for 2027–28 – apply now">
+              <span className="dot" aria-hidden="true" />
+              <strong>Admissions Open</strong>
+              <span className="hero__badge-year">2027–28</span>
+              <span className="hero__badge-cta">Apply <ArrowRight size={14} aria-hidden="true" /></span>
+            </Link>
             <h1>Where <em>knowledge</em> meets character and success</h1>
             <p className="hero__lead">
               {site.name} offers Science (PCMB, PCMC) and Commerce (EBAC) with integrated coaching for
