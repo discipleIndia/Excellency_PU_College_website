@@ -1,0 +1,13 @@
+{
+  "name": "Excellency PU College",
+  "short_name": "Excellency PUC",
+  "description": "PU Science & Commerce with integrated IIT-JEE, NEET, CET, IPMAT, CUET and CA Foundation coaching — Bengaluru.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0c2a62",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
