@@ -8,6 +8,16 @@ import { routes, redirects, getSeo, canonicalUrl, normalizePath, notFoundSeo } f
 import { iconNames } from '../components/Icon.jsx';
 
 describe('content requirements', () => {
+  it('advisory board photos exist and LinkedIn links are profile URLs', () => {
+    const withPhoto = advisoryBoard.filter((m) => m.photo);
+    expect(withPhoto).toHaveLength(6);
+    for (const m of withPhoto) expect(fs.existsSync(path.join(process.cwd(), 'public', m.photo))).toBe(true);
+    const withLinkedIn = advisoryBoard.filter((m) => m.linkedin);
+    expect(withLinkedIn).toHaveLength(5);
+    for (const m of withLinkedIn) expect(m.linkedin).toMatch(/^https:\/\/www\.linkedin\.com\/in\/[\w-]+\/$/);
+    expect(advisoryBoard.find((m) => m.name.includes('Raja')).qualification).toBe('B.E., MBA, M.Phil., Ph.D.');
+  });
+
   it('integrated courses are in the requested order', () => {
     expect(courses.map((c) => c.short)).toEqual(['IIT-JEE', 'NEET', 'CET', 'IPMAT', 'CUET', 'CA Foundation']);
     expect(new Set(courses.map((c) => c.id)).size).toBe(courses.length);

@@ -113,14 +113,34 @@ export const fiveE = [
 ];
 
 // ───────────── About: Advisory Board ─────────────
-// Optional per member: photo ('/images/team/<name>.jpg', square ~400×400) and linkedin (profile URL).
+// Optional per member: qualification (degrees, shown under the name), photo ('/images/team/<name>.jpg',
+// square ~400×400) and linkedin (profile URL).
 export const advisoryBoard = [
-  { name: 'Shri. Auditor Nagaraj Yalachavadi', detail: 'Secretary, Vishwa Manava Trust, Bengaluru', role: 'Chairman' },
-  { name: 'Dr. A. M. Suresh', detail: 'Founder & Managing Director, Disciples India, Bengaluru', role: 'Vice Chairman' },
-  { name: 'Dr. Channaveere Gowda B. N.', detail: 'Principal Consultant, Inspire Management Consultants, Bengaluru', role: 'Member' },
-  { name: 'Dr. K. G. Raja', detail: 'Director, Disciples Competitive Exams Academy, Bengaluru', role: 'Member' },
-  { name: 'Shri. Sreeram Murthy Garuda', detail: 'Director & CEO, GNR Robotics Pvt Ltd, Bengaluru', role: 'Member' },
-  { name: 'Mr. Ashwin Chintalapalli', detail: 'Director, Disciples Abroad, Bengaluru', role: 'Member' },
+  {
+    name: 'Shri. Auditor Nagaraj Yalachavadi', detail: 'Secretary, Vishwa Manava Trust, Bengaluru', role: 'Chairman',
+    photo: '/images/team/nagaraj-yalachavadi.jpg',
+  },
+  {
+    name: 'Dr. A. M. Suresh', qualification: 'MBA, M.Com., M.Phil., Ph.D. (Management), MIMA',
+    detail: 'Founder & Managing Director, Disciples India, Bengaluru', role: 'Vice Chairman',
+    photo: '/images/team/suresh-am.jpg', linkedin: 'https://www.linkedin.com/in/dr-suresh-a-m-59769829/',
+  },
+  {
+    name: 'Dr. Channaveere Gowda B. N.', qualification: 'M.A., MBA, M.Phil., PGDPM, KSET, Ph.D.',
+    detail: 'Principal Consultant, Inspire Management Consultants, Bengaluru', role: 'Member',
+    photo: '/images/team/channaveere-gowda-bn.jpg', linkedin: 'https://www.linkedin.com/in/dr-beguru-nanjappa-channaveere-gowda-495957338/',
+  },
+  {
+    name: 'Dr. K. G. Raja', qualification: 'B.E., MBA, M.Phil., Ph.D.',
+    detail: 'Director, Disciples Competitive Exams Academy, Bengaluru', role: 'Member',
+    photo: '/images/team/raja-kg.jpg', linkedin: 'https://www.linkedin.com/in/dr-raja-kg-25229764/',
+  },
+  {
+    name: 'Shri. Sreeram Murthy Garuda', qualification: 'MBA, SMP (IIM Calcutta), CID (IICA), Ph.D. (pursuing)',
+    detail: 'Director & CEO, GNR Robotics Pvt Ltd, Bengaluru', role: 'Member',
+    photo: '/images/team/sreeram-murthy-garuda.jpg', linkedin: 'https://www.linkedin.com/in/gsreeramamurthy/',
+  },
+  { name: 'Mr. Ashwin Chintalapalli', qualification: 'B.Sc., MBA', detail: 'Director, Disciples Abroad, Bengaluru', role: 'Member' },
   {
     name: 'Mr. K. M. Shivaprasad', detail: 'Director, Excellency PU College', role: 'Secretary',
     photo: '/images/team/shivaprasad-km.jpg', linkedin: 'https://www.linkedin.com/in/shivaprasad-k-m-65760519/',

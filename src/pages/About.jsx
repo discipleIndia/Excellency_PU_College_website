@@ -126,6 +126,7 @@ function Advisory() {
       <div>
         <span className="advisor__role">{m.role}</span>
         <h3>{m.name}</h3>
+        {m.qualification && <span className="advisor__qual">{m.qualification}</span>}
         <p>{m.detail}</p>
         {m.linkedin && (
           <a href={m.linkedin} target="_blank" rel="noopener noreferrer" className="advisor__linkedin"

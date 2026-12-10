@@ -127,8 +127,11 @@ export default function LeadPopup() {
               <h2 id="lead-title">Get admission information</h2>
               <p className="lead__lead">Share your details and our counsellor will reach out to you.</p>
               <form className="form" onSubmit={submit} noValidate>
-                {field('name', 'Full name', { ref: firstInput, autoComplete: 'name' })}
-                {field('phone', 'Mobile number', { type: 'tel', inputMode: 'tel', autoComplete: 'tel', placeholder: '10-digit mobile' })}
+                <div className="form__row">
+                  {field('name', 'Full name', { ref: firstInput, autoComplete: 'name' })}
+                  {field('phone', 'Mobile number', { type: 'tel', inputMode: 'tel', autoComplete: 'tel', placeholder: '10-digit mobile' })}
+                </div>
+                <div className="form__row">
                 {field('email', 'Email', { type: 'email', autoComplete: 'email' }, false)}
                 <div className={`field ${errors.purpose ? 'field--error' : ''}`}>
                   <label htmlFor="lead-purpose">Purpose <span className="req">*</span></label>
@@ -137,6 +140,7 @@ export default function LeadPopup() {
                     {enquiryPurposes.map((p) => <option key={p}>{p}</option>)}
                   </select>
                   {errors.purpose && <div className="field__error">{errors.purpose}</div>}
+                </div>
                 </div>
                 <div className="hp" aria-hidden="true">
                   <label htmlFor="lead-website">Website</label>
