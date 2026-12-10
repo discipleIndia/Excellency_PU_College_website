@@ -116,7 +116,7 @@ export const fiveE = [
 export const advisoryBoard = [
   { name: 'Shri. Auditor Nagaraj Yalachavadi', detail: 'Secretary, Vishwa Manava Trust, Bengaluru', role: 'Chairman' },
   { name: 'Dr. A. M. Suresh', detail: 'Founder & Managing Director, Disciples India, Bengaluru', role: 'Vice Chairman' },
-  { name: 'Dr. Channaveere Gowda C. V.', detail: 'Principal Consultant, Inspire Management Consultants, Bengaluru', role: 'Member' },
+  { name: 'Dr. Channaveere Gowda B. N.', detail: 'Principal Consultant, Inspire Management Consultants, Bengaluru', role: 'Member' },
   { name: 'Dr. K. G. Raja', detail: 'Director, Disciples Competitive Exams Academy, Bengaluru', role: 'Member' },
   { name: 'Shri. Sreeram Murthy Garuda', detail: 'Director & CEO, GNR Robotics Pvt Ltd, Bengaluru', role: 'Member' },
   { name: 'Mr. Ashwin Chintalapalli', detail: 'Director, Disciples Abroad, Bengaluru', role: 'Member' },
