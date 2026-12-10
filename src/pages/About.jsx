@@ -118,11 +118,21 @@ function Advisory() {
   const rest = advisoryBoard.slice(2);
   const card = (m, i, featured) => (
     <li key={m.name + m.role} className={`advisor ${featured ? 'advisor--featured' : ''}`}>
-      <span className="advisor__avatar" aria-hidden="true">{m.name === 'Principal' ? <UserRound size={30} /> : initials(m.name)}</span>
+      <span className={`advisor__avatar ${m.photo ? 'advisor__avatar--photo' : ''}`} aria-hidden={!m.photo}>
+        {m.photo
+          ? <img src={m.photo} alt={m.name} width="64" height="64" loading="lazy" decoding="async" />
+          : m.name === 'Principal' ? <UserRound size={30} /> : initials(m.name)}
+      </span>
       <div>
         <span className="advisor__role">{m.role}</span>
         <h3>{m.name}</h3>
         <p>{m.detail}</p>
+        {m.linkedin && (
+          <a href={m.linkedin} target="_blank" rel="noopener noreferrer" className="advisor__linkedin"
+             aria-label={`${m.name} on LinkedIn (opens in a new tab)`}>
+            <SocialIcon name="linkedin" /> LinkedIn
+          </a>
+        )}
       </div>
       <span className="advisor__no" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
     </li>

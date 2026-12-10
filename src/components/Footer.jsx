@@ -12,6 +12,7 @@ const quick = [
   { to: '/admissions', label: 'Admissions' },
   { to: '/campus', label: 'Campus Life' },
   { to: '/scholarship-test', label: 'Scholarship Test' },
+  { to: '/careers', label: 'Careers' },
   { to: '/contact', label: 'Contact Us' },
 ];
 

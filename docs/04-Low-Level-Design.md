@@ -39,6 +39,7 @@
 | `/admissions` | `Admissions` | reached via **Apply Now** |
 | `/campus` | `Campus` | gallery renders only when `gallery[]` has items |
 | `/scholarship-test` | `ScholarshipTest` | |
+| `/careers` | `Careers` | Teaching / Non-Teaching accordion, one shared application form |
 | `/contact` | `Contact` | |
 | keys of `redirects` | `<Navigate replace>` | e.g. `/test → /scholarship-test` |
 | `*` | `NotFound` | |
@@ -74,6 +75,7 @@ navLinks  [{ to, label, children?[{to, label}] }]
 |---|---|---|
 | **Website Leads** | Timestamp · Name · Phone · Email · Purpose · Page | Welcome popup (`type: lead`) |
 | **Contact Enquiries** | Timestamp · Name · Phone · Email · Purpose · Message · Page | Contact form & Admissions application (`type: enquiry`) |
+| **Career Applications** | Timestamp · Name · Mobile · Email · Date of Birth · Applying For · Qualification · Experience · Current Location · Resume (Drive link) · Page | Careers page (`type: career`); the résumé (base64 `resumeData` + `resumeName`) is saved by `saveResume_` into the private Drive folder *Excellency PUC – Career Resumes* |
 | **Scholarship Test** | Timestamp · Candidate Name · Mobile · Email · Father Name · Father Mobile · School · Score · Total · Percentage · Time Taken · Section-wise Score · Answers · Page | Scholarship test (`type: test`) |
 
 Request body (POST, `Content-Type: text/plain`):
@@ -111,7 +113,18 @@ Stages: `intro → quiz → result`.
 `active` index; auto-advances every 4 s when motion is allowed and the pointer/focus is not inside; tabs pattern with
 roving `tabIndex` and arrow keys. CSS grows the active tile (`flex-grow`) and reveals its value text.
 
-### 5.5 `Reveal` (scroll animation, SSR-safe)
+### 5.5 `Careers`
+* `validateCareer(values, file)` → errors (all fields required; age 18+ from `ageOn(dob)`; `resumeError(file)` allows
+  PDF/DOC/DOCX up to 2 MB).
+* Opening a category section ticks that category in the shared form state (state lives in the page, so switching
+  sections keeps typed values). `fileToBase64` → `submitToSheet('career', …)`; `sanitize` passes `resumeData` untruncated.
+* Apps Script limits: whole request ≤ 3 MB for `career` (20 KB for other types); decoded file ≤ 2 MB; extension whitelist.
+
+### 5.6 `JustifyLongText`
+After each navigation, resize, content change and font load, every `main p, main blockquote, .footer p, .modal p`
+whose rendered height ÷ line-height ≥ 4 gets `.text-justify`; centred/right-aligned text and addresses are skipped.
+
+### 5.7 `Reveal` (scroll animation, SSR-safe)
 Renders visible by default (pre-rendered HTML is readable without JS). After mount, only elements still below the
 fold switch to `reveal` (hidden) and animate in via `IntersectionObserver`.
 

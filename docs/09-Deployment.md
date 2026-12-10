@@ -23,6 +23,11 @@ Overview: **source** on branch `main`, **website** on branch `gh-pages`, served 
    ```
    `.env` is git-ignored, so the URL is not pushed to GitHub.
 
+> **Upgrading to v2.1 (Careers):** paste the new `Code.gs` → **Save** → choose **setup** → **Run** → approve the new
+> **Google Drive** permission (needed to store résumés). This creates the *Career Applications* tab and the private Drive
+> folder *Excellency PUC – Career Resumes*. Then **Deploy → Manage deployments → ✏️ Edit → Version: New version → Deploy**
+> (same URL). Résumés stay private to the Google account that owns the script.
+
 > **Upgrading from v1:** paste the new `Code.gs`, then **Deploy → Manage deployments → ✏️ Edit → Version: New version →
 > Deploy**. The URL stays the same. The old *Test Results* tab is left untouched; new results go to *Scholarship Test*.
 

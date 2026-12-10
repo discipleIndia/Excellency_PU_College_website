@@ -6,7 +6,7 @@ import { submitToSheet, rememberVisitor, getVisitor, isValidEmail, isValidPhone 
 
 const FIRST_DELAY = 2500; // ms after the site opens
 const REPEAT_DELAY = 30000; // ms after closing without submitting
-const SKIP_ROUTES = ['/scholarship-test', '/contact', '/admissions']; // pages that already have their own form
+const SKIP_ROUTES = ['/scholarship-test', '/contact', '/admissions', '/careers']; // pages that already have their own form
 
 const empty = { name: '', phone: '', email: '', purpose: '', website: '' }; // website = spam honeypot
 
@@ -116,12 +116,13 @@ export default function LeadPopup() {
           ) : (
             <>
               <Link to="/scholarship-test" className="lead__scholar" onClick={close}>
-                <span className="lead__scholar-icon"><Award size={22} aria-hidden="true" /></span>
-                <span>
+                <span className="lead__scholar-icon"><Award size={30} aria-hidden="true" /></span>
+                <span className="lead__scholar-text">
+                  <span className="lead__scholar-tag">Free · Online · 15 minutes</span>
                   <b>Excellency Scholarship Test</b>
-                  <small>Write the free online test and avail a fee scholarship</small>
+                  <small>Write the free online test and avail a fee scholarship for <span className="nowrap">2027–28</span>.</small>
+                  <span className="lead__scholar-cta">Take the test <ArrowRight size={16} aria-hidden="true" className="lead__scholar-arrow" /></span>
                 </span>
-                <ArrowRight size={18} aria-hidden="true" className="lead__scholar-arrow" />
               </Link>
               <h2 id="lead-title">Get admission information</h2>
               <p className="lead__lead">Share your details and our counsellor will reach out to you.</p>

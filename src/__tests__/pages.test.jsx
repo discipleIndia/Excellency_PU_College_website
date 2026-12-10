@@ -88,6 +88,12 @@ describe('about pages', () => {
     expect(screen.getByText('Joint Secretary')).toBeInTheDocument();
     expect(document.querySelectorAll('.advisor')).toHaveLength(8);
   });
+  it('advisory board shows the secretary photo and LinkedIn profile', () => {
+    renderAt('/about/advisory-board');
+    expect(screen.getByRole('img', { name: 'Mr. K. M. Shivaprasad' })).toHaveAttribute('src', '/images/team/shivaprasad-km.jpg');
+    expect(screen.getByRole('link', { name: /Shivaprasad on LinkedIn/ }))
+      .toHaveAttribute('href', 'https://www.linkedin.com/in/shivaprasad-k-m-65760519/');
+  });
   it('about college has vision, mission, objectives and promise', () => {
     renderAt('/about/college');
     expect(screen.getByRole('heading', { name: 'Vision' })).toBeInTheDocument();
@@ -97,7 +103,7 @@ describe('about pages', () => {
   });
   it('director page links to LinkedIn', () => {
     renderAt('/about/director');
-    expect(screen.getByRole('link', { name: /LinkedIn/ })).toHaveAttribute('href', 'https://www.linkedin.com/in/shivaprasad-k-m-65760519');
+    expect(screen.getByRole('link', { name: /LinkedIn/ })).toHaveAttribute('href', 'https://www.linkedin.com/in/shivaprasad-k-m-65760519/');
   });
 });
 

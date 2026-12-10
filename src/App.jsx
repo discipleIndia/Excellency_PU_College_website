@@ -3,6 +3,7 @@ import { Routes, Route, Navigate, useLocation } from 'react-router-dom';
 import Header from './components/Header.jsx';
 import Footer from './components/Footer.jsx';
 import LeadPopup from './components/LeadPopup.jsx';
+import JustifyLongText from './components/JustifyLongText.jsx';
 import Home from './pages/Home.jsx';
 import About from './pages/About.jsx';
 import Academics from './pages/Academics.jsx';
@@ -12,6 +13,7 @@ import Admissions from './pages/Admissions.jsx';
 import Campus from './pages/Campus.jsx';
 import ScholarshipTest from './pages/ScholarshipTest.jsx';
 import Contact from './pages/Contact.jsx';
+import Careers from './pages/Careers.jsx';
 import NotFound from './pages/NotFound.jsx';
 import { getSeo, canonicalUrl, redirects } from './data/seo.js';
 
@@ -46,6 +48,7 @@ export default function App() {
     <>
       <a className="skip-link" href="#main">Skip to content</a>
       <RouteEffects />
+      <JustifyLongText />
       <Header />
       <main id="main" tabIndex={-1}>
         <Routes>
@@ -58,6 +61,7 @@ export default function App() {
           <Route path="/admissions" element={<Admissions />} />
           <Route path="/campus" element={<Campus />} />
           <Route path="/scholarship-test" element={<ScholarshipTest />} />
+          <Route path="/careers" element={<Careers />} />
           <Route path="/contact" element={<Contact />} />
           {Object.entries(redirects).map(([from, to]) => (
             <Route key={from} path={from} element={<Navigate to={to} replace />} />

@@ -19,8 +19,8 @@ Open http://localhost:5173.
 | Command | What it does |
 |---|---|
 | `npm run dev` | Development server with hot reload |
-| `npm test` | Runs the automated test suite (138 tests) |
-| `npm run build` | Production build + pre-render 21 pages, redirects, 404, sitemap, robots |
+| `npm test` | Runs the automated test suite (152 tests) |
+| `npm run build` | Production build + pre-render 22 pages, redirects, 404, sitemap, robots |
 | `npm run preview` | Serves the production build at http://localhost:4173 |
 | `npm run deploy` | Tests → build → publish `dist/` to the `gh-pages` branch (custom domain included) |
 
@@ -28,7 +28,7 @@ Open http://localhost:5173.
 1. Copy `.env.example` to `.env` and paste your Google Apps Script URL into `VITE_SHEET_ENDPOINT`
    (see [docs/09-Deployment.md](docs/09-Deployment.md#2-connect-google-sheets-one-sheet-three-tabs)).
 2. Edit content in `src/data/site.js` — lines marked `TODO` still need real details
-   (principal's name/message, director's own message & photo, exact map coordinates, Facebook/YouTube links,
+   (principal's name/message, director's own message, exact map coordinates, Facebook/YouTube links,
    notices/dates, faculty, campus photos).
 
 ## Where things are

@@ -1,5 +1,19 @@
 # Changelog
 
+## 2.1.0 — 2026-12-10
+### Added
+- **Careers** page (`/careers`, in the menu and footer): Teaching Staff and Non-Teaching Staff sections open one
+  application form with category check boxes; name, mobile, email, date of birth, qualification, experience, location
+  and résumé upload (PDF/DOC/DOCX, max 2 MB). Saved to the new *Career Applications* tab; résumés go to a private Drive folder.
+- Advisory Board: photo and LinkedIn profile for Mr. K. M. Shivaprasad (also used on the Director's Message).
+- Paragraphs of four or more lines are justified automatically.
+
+### Changed
+- Larger, high-contrast Scholarship Test card in the welcome popup; highlighted "Admissions Open" badge.
+- Welcome popup: email optional; forms now show an error when the Google Sheet rejects data.
+- Advisory Board: Dr. Channaveere Gowda B. N.
+- Apps Script 2.1 (`career` type, Drive résumé storage).
+
 ## 2.0.0 — 2026-12-05
 ### Added
 - About Trust (Vishwa Manava Trust: history, founding trustees, objectives, registered office).

@@ -2,6 +2,7 @@ import { SHEET_ENDPOINT } from '../config.js';
 
 export const LEAD_KEY = 'excellency_lead';
 const MAX_LEN = 500;
+const MAX_FILE_CHARS = 2_900_000; // base64 of a 2 MB résumé (career form only)
 const MIN_GAP_MS = 4000; // client-side throttle between submissions
 
 let lastSubmit = 0;
@@ -20,14 +21,14 @@ export function sanitize(data) {
   for (const [k, v] of Object.entries(data)) {
     if (v === undefined || v === null) continue;
     if (typeof v === 'number' || typeof v === 'boolean') out[k] = v;
-    else if (typeof v === 'string') out[k] = v.trim().slice(0, k === 'answers' || k === 'message' ? 2000 : MAX_LEN);
+    else if (typeof v === 'string') out[k] = k === 'resumeData' ? v.slice(0, MAX_FILE_CHARS) : v.trim().slice(0, k === 'answers' || k === 'message' ? 2000 : MAX_LEN);
   }
   return out;
 }
 
 /**
  * Sends a form submission to the Google Apps Script web app, which writes it
- * to the matching worksheet. type: 'lead' | 'enquiry' | 'test'.
+ * to the matching worksheet. type: 'lead' | 'enquiry' | 'test' | 'career'.
  *
  * Uses a "simple" text/plain POST (no CORS preflight). The script's JSON reply
  * is read: a rejection ({"ok":false,"error":…}), an HTTP error or a network

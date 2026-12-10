@@ -113,6 +113,7 @@ export const fiveE = [
 ];
 
 // ───────────── About: Advisory Board ─────────────
+// Optional per member: photo ('/images/team/<name>.jpg', square ~400×400) and linkedin (profile URL).
 export const advisoryBoard = [
   { name: 'Shri. Auditor Nagaraj Yalachavadi', detail: 'Secretary, Vishwa Manava Trust, Bengaluru', role: 'Chairman' },
   { name: 'Dr. A. M. Suresh', detail: 'Founder & Managing Director, Disciples India, Bengaluru', role: 'Vice Chairman' },
@@ -120,7 +121,10 @@ export const advisoryBoard = [
   { name: 'Dr. K. G. Raja', detail: 'Director, Disciples Competitive Exams Academy, Bengaluru', role: 'Member' },
   { name: 'Shri. Sreeram Murthy Garuda', detail: 'Director & CEO, GNR Robotics Pvt Ltd, Bengaluru', role: 'Member' },
   { name: 'Mr. Ashwin Chintalapalli', detail: 'Director, Disciples Abroad, Bengaluru', role: 'Member' },
-  { name: 'Mr. K. M. Shivaprasad', detail: 'Director, Excellency PU College', role: 'Secretary' },
+  {
+    name: 'Mr. K. M. Shivaprasad', detail: 'Director, Excellency PU College', role: 'Secretary',
+    photo: '/images/team/shivaprasad-km.jpg', linkedin: 'https://www.linkedin.com/in/shivaprasad-k-m-65760519/',
+  },
   { name: 'Principal', detail: 'Excellency PU College', role: 'Joint Secretary' },
 ];
 
@@ -129,8 +133,8 @@ export const people = {
     name: 'K M Shivaprasad',
     role: 'Director',
     qualification: 'MBA, M.Com, M.Phil, PGDIT, (PhD)',
-    linkedin: 'https://www.linkedin.com/in/shivaprasad-k-m-65760519',
-    photo: '', // TODO: e.g. '/images/director.jpg'
+    linkedin: 'https://www.linkedin.com/in/shivaprasad-k-m-65760519/',
+    photo: '/images/team/shivaprasad-km.jpg',
     message:
       'Education is the most powerful investment a family can make in a child’s future. Excellency PU College ' +
       'was founded so that every student — irrespective of background — can access rigorous academics, expert ' +
@@ -263,6 +267,42 @@ export const notices = [
   { date: '2026-11-18', title: 'Orientation on IIT-JEE, NEET, CET, IPMAT, CUET and CA career paths', tag: 'Events' },
 ];
 
+// ───────────── Careers (/careers) ─────────────
+// Both categories open the same application form ("Career Applications" sheet tab).
+export const careers = {
+  intro: 'Excellency PU College is always looking for committed teachers and staff who share our values of excellence, ethics and empathy. Choose the category you are interested in, fill in the form and upload your résumé — our team will contact shortlisted candidates.',
+  categories: [
+    {
+      id: 'teaching',
+      label: 'Teaching Staff',
+      icon: 'Presentation',
+      summary: 'Lecturers for PUC Science and Commerce, and faculty for integrated competitive-exam coaching.',
+      roles: [
+        'Physics, Chemistry, Mathematics, Biology lecturers',
+        'Computer Science / Electronics lecturers',
+        'Accountancy, Business Studies, Economics, Statistics lecturers',
+        'English, Kannada, Hindi and Sanskrit lecturers',
+        'IIT-JEE, NEET, CET, IPMAT, CUET and CA Foundation faculty',
+      ],
+    },
+    {
+      id: 'non-teaching',
+      label: 'Non-Teaching Staff',
+      icon: 'Briefcase',
+      summary: 'Administration and support roles that keep the campus running smoothly.',
+      roles: [
+        'Office administration & front office',
+        'Accounts & admissions counselling',
+        'Laboratory assistants & librarian',
+        'IT support',
+        'Housekeeping, security & transport support',
+      ],
+    },
+  ],
+  experience: ['Fresher', 'Less than 1 year', '1–3 years', '3–5 years', '5–10 years', 'More than 10 years'],
+  resume: { maxMB: 2, accept: '.pdf,.doc,.docx', types: ['pdf', 'doc', 'docx'] },
+};
+
 export const enquiryPurposes = [
   'Admission – Science (PCMB / PCMC)',
   'Admission – Commerce (EBAC)',
@@ -314,5 +354,6 @@ export const navLinks = [
   },
   { to: '/campus', label: 'Campus Life' },
   { to: '/scholarship-test', label: 'Scholarship Test' },
+  { to: '/careers', label: 'Careers' },
   { to: '/contact', label: 'Contact' },
 ];

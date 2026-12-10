@@ -32,6 +32,12 @@ Priority: **M** = must, **S** = should, **C** = could. Every requirement is trac
 | FR-24 | Contact page with enquiry form saved to "Contact Enquiries" | M | `Contact.jsx`, `EnquiryForm.jsx` | components.test |
 | FR-25 | All form data stored in ONE Google Sheet via ONE Apps Script | M | `google-apps-script/Code.gs` | manual (`testSubmissions`) |
 | FR-26 | Old URLs keep working (redirect) | S | `seo.js → redirects`, pre-rendered redirect pages | pages.test redirects |
+| FR-27 | Careers page: Teaching Staff / Non-Teaching Staff sections open the same application form with a category check box (one or both) | M | `Careers.jsx`, `site.js → careers` | careers.test |
+| FR-28 | Career form: name, mobile, email, date of birth, qualification, experience, current location, résumé upload (PDF/DOC/DOCX ≤ 2 MB) | M | `Careers.jsx → validateCareer, resumeError` | careers.test |
+| FR-29 | Career applications stored in the "Career Applications" tab; résumés saved to a private Google Drive folder, linked in the sheet | M | `Code.gs → saveResume_` | manual (`testSubmissions`) |
+| FR-30 | Paragraphs of 4+ lines are justified; shorter text, addresses and centred text are not | S | `JustifyLongText.jsx` | justify.test |
+| FR-31 | Advisory Board members can show a photo and LinkedIn profile (K. M. Shivaprasad added) | M | `site.js → advisoryBoard`, `About.jsx` | pages.test |
+| FR-32 | Welcome popup shows a large, high-contrast Scholarship Test card | M | `LeadPopup.jsx`, `.lead__scholar` | components.test |
 
 ## 2. Non-functional requirements
 

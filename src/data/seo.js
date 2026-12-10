@@ -37,6 +37,7 @@ export const routes = [
   { path: '/admissions', title: t('Admissions 2027–28'), description: 'Admission process, 60% eligibility, documents required and important dates for I PUC Science and Commerce at Excellency PU College.', priority: 0.9 },
   { path: '/campus', title: t('Campus Life & Facilities'), description: 'Smart classrooms, science and computer labs, library, sports, transport and a safe campus at Excellency PU College, Bengaluru.', priority: 0.6 },
   { path: '/scholarship-test', title: t('Scholarship Test for SSLC / 10th Students'), description: 'Take the free online Excellency Scholarship Test — 15 questions, 15 minutes, instant result — and become eligible for a fee scholarship.', priority: 0.9 },
+  { path: '/careers', title: t('Careers – Teaching & Non-Teaching Jobs'), description: 'Work at Excellency PU College, Bengaluru. Apply online for teaching (PUC lecturers, JEE / NEET / CET faculty) and non-teaching staff positions — upload your résumé in minutes.', priority: 0.6 },
   { path: '/contact', title: t('Contact & Directions'), description: `Contact Excellency PU College, Kodegehalli Main Road, Bengaluru – 560112: ${site.contact.phone}, ${site.contact.emails.join(', ')}. Get Google Maps directions to the campus.`, priority: 0.8 },
 ];
 
