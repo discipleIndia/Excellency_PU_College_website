@@ -6,6 +6,7 @@
   application form with category check boxes; name, mobile, email, date of birth, qualification, experience, location
   and résumé upload (PDF/DOC/DOCX, max 2 MB). Saved to the new *Career Applications* tab; résumés go to a private Drive folder.
 - Advisory Board: photo and LinkedIn profile for Mr. K. M. Shivaprasad (also used on the Director's Message).
+- Advisory Board: Mr. M. Satheesh (Project Manager, TCS) with photo and LinkedIn profile; the Principal's card now sits centred below.
 - Paragraphs of four or more lines are justified automatically.
 
 ### Changed

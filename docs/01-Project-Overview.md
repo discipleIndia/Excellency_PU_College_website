@@ -34,7 +34,7 @@ The site must:
 /                                Home (hero, five E's motto, programmes, courses, scholarship, notices, map)
 ├── /about/trust                 About Trust (trustees table, objectives, registered office)
 ├── /about/college               About College (motto, vision, mission, objectives, values, promise)
-├── /about/advisory-board        College Advisory Board (8 members)
+├── /about/advisory-board        College Advisory Board (9 members)
 ├── /about/director              Director's Message (+ LinkedIn)
 ├── /about/principal             Principal's Message
 ├── /academics/science           Science: PCMB, PCMC + chapter-wise syllabus

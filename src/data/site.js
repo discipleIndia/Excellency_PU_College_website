@@ -142,8 +142,14 @@ export const advisoryBoard = [
   },
   { name: 'Mr. Ashwin Chintalapalli', qualification: 'B.Sc., MBA', detail: 'Director, Disciples Abroad, Bengaluru', role: 'Member' },
   {
-    name: 'Mr. K. M. Shivaprasad', detail: 'Director, Excellency PU College', role: 'Secretary',
+    name: 'Mr. K. M. Shivaprasad', qualification: 'MBA, M.Com, M.Phil, PGDIT, (PhD)',
+    detail: 'Director, Excellency PU College', role: 'Secretary',
     photo: '/images/team/shivaprasad-km.jpg', linkedin: 'https://www.linkedin.com/in/shivaprasad-k-m-65760519/',
+  },
+  {
+    name: 'Mr. M. Satheesh', qualification: 'MBA',
+    detail: 'Project Manager, Tata Consultancy Services Ltd, Bengaluru', role: 'Member',
+    photo: '/images/team/satheesh-m.jpg', linkedin: 'https://www.linkedin.com/in/satheesh987/',
   },
   { name: 'Principal', detail: 'Excellency PU College', role: 'Joint Secretary' },
 ];

@@ -12,7 +12,7 @@ Priority: **M** = must, **S** = should, **C** = could. Every requirement is trac
 | FR-04 | About menu: About Trust, About College, Advisory Board, Director's Message, Principal's Message | M | `site.js → navLinks`, `About.jsx` | data.test, pages.test |
 | FR-05 | About Trust: history, founding trustees table, 8 objectives, commitment, registered office | M | `site.js → trust`, `About.jsx → Trust` | pages.test "trust page" |
 | FR-06 | About College: motto, vision, mission, 5 objectives, 5 core values, institutional promise | M | `site.js → college, fiveE` | pages.test "about college" |
-| FR-07 | Advisory Board with 8 members and designations | M | `site.js → advisoryBoard` | data.test, pages.test |
+| FR-07 | Advisory Board with 9 members and designations | M | `site.js → advisoryBoard` | data.test, pages.test |
 | FR-08 | Director's message with LinkedIn profile | M | `people.director` | pages.test |
 | FR-09 | Integrated Courses in order: IIT-JEE, NEET, CET, IPMAT, CUET, CA Foundation, each with its own page | M | `courses.js`, `Courses.jsx` | data.test order, pages.test |
 | FR-10 | Academics menu with Science / Commerce syllabus and Faculty pages per stream | M | `Academics.jsx`, `Faculty.jsx` | pages.test |

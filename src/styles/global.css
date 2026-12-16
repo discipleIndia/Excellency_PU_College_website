@@ -811,6 +811,8 @@ a.pill:hover { color: #fff; background: var(--c); }
 .promise p { margin: 0; font-family: var(--font-serif); font-size: clamp(1.2rem, 2.4vw, 1.55rem); line-height: 1.5; }
 .advisors { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; margin-top: 1rem; }
 .advisors--lead { margin-top: 1.75rem; }
+/* A lone last card (the Principal) sits centred on its own row. */
+.advisors > .advisor:last-child:nth-child(odd) { grid-column: 1 / -1; justify-self: center; width: calc(50% - 0.5rem); }
 .advisor { position: relative; display: flex; gap: 1rem; align-items: center; padding: 1.25rem 1.35rem; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; transition: transform 0.25s var(--ease), box-shadow 0.25s; }
 .advisor:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
 .advisor__avatar { flex-shrink: 0; width: 64px; height: 64px; border-radius: 50%; display: grid; place-items: center; font-family: var(--font-serif); font-weight: 700; font-size: 1.3rem; color: var(--navy-700); background: var(--navy-50); box-shadow: 0 0 0 4px #fff, 0 0 0 5px var(--line); }
@@ -1073,6 +1075,7 @@ a.pill:hover { color: #fff; background: var(--c); }
 @media (max-width: 760px) {
   .five-e__tile { flex: 1 1 calc(50% - 1rem); }
   .objective-grid, .advisors { grid-template-columns: 1fr; }
+  .advisors > .advisor:last-child:nth-child(odd) { width: 100%; }
 }
 
 @media (max-width: 640px) {

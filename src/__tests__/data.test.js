@@ -10,10 +10,10 @@ import { iconNames } from '../components/Icon.jsx';
 describe('content requirements', () => {
   it('advisory board photos exist and LinkedIn links are profile URLs', () => {
     const withPhoto = advisoryBoard.filter((m) => m.photo);
-    expect(withPhoto).toHaveLength(6);
+    expect(withPhoto).toHaveLength(7);
     for (const m of withPhoto) expect(fs.existsSync(path.join(process.cwd(), 'public', m.photo))).toBe(true);
     const withLinkedIn = advisoryBoard.filter((m) => m.linkedin);
-    expect(withLinkedIn).toHaveLength(5);
+    expect(withLinkedIn).toHaveLength(6);
     for (const m of withLinkedIn) expect(m.linkedin).toMatch(/^https:\/\/www\.linkedin\.com\/in\/[\w-]+\/$/);
     expect(advisoryBoard.find((m) => m.name.includes('Raja')).qualification).toBe('B.E., MBA, M.Phil., Ph.D.');
   });
@@ -43,9 +43,10 @@ describe('content requirements', () => {
     expect(trust.objectives).toHaveLength(8);
     expect(trust.office).toMatch(/Vijayanagar, Bengaluru – 560040/);
   });
-  it('advisory board has 8 members with the right offices', () => {
-    expect(advisoryBoard).toHaveLength(8);
-    expect(advisoryBoard.map((m) => m.role)).toEqual(['Chairman', 'Vice Chairman', 'Member', 'Member', 'Member', 'Member', 'Secretary', 'Joint Secretary']);
+  it('advisory board has 9 members with the right offices', () => {
+    expect(advisoryBoard).toHaveLength(9);
+    expect(advisoryBoard.map((m) => m.role)).toEqual(['Chairman', 'Vice Chairman', 'Member', 'Member', 'Member', 'Member', 'Secretary', 'Member', 'Joint Secretary']);
+    expect(advisoryBoard.at(-2).name).toBe('Mr. M. Satheesh');
   });
   it('college content has the five objectives and the five Es', () => {
     expect(college.objectives).toHaveLength(5);

@@ -82,11 +82,12 @@ describe('about pages', () => {
     expect(within(table).getByText('Shri K. H. Mari Bettaiah')).toBeInTheDocument();
     expect(screen.getByText(/No. 51\/49/)).toBeInTheDocument();
   });
-  it('advisory board shows all 8 members', () => {
+  it('advisory board shows all 9 members', () => {
     renderAt('/about/advisory-board');
     expect(screen.getByText('Dr. A. M. Suresh')).toBeInTheDocument();
     expect(screen.getByText('Joint Secretary')).toBeInTheDocument();
-    expect(document.querySelectorAll('.advisor')).toHaveLength(8);
+    expect(document.querySelectorAll('.advisor')).toHaveLength(9);
+    expect(screen.getByRole('link', { name: /Satheesh on LinkedIn/ })).toHaveAttribute('href', 'https://www.linkedin.com/in/satheesh987/');
   });
   it('advisory board shows the secretary photo and LinkedIn profile', () => {
     renderAt('/about/advisory-board');
